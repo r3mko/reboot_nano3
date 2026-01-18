@@ -1,0 +1,3 @@
+#!/bin/sh
+
+/sbin/sysctl -w net.ipv6.conf.wlan0.disable_ipv6=1
