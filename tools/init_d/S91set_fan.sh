@@ -1,9 +1,9 @@
 #!/bin/sh
-# Set fan speed (range).
+# Set fan speed.
 
 HOST="127.0.0.1"
 PORT="4028"
-JSON='{"command":"ascset","parameter":"0,fan-spd,35-100"}'
+JSON='{"command":"ascset","parameter":"0,fan-spd,35"}'
 
 (
     sleep 60
