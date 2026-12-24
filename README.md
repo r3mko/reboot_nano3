@@ -31,6 +31,7 @@ A small Linux daemon for embedded RISC-V boards that checks `/proc/uptime` every
 ## Prerequisites
 
 - RISC-V cross-compiler (`gcc-riscv64-linux-gnu`)  
+- Ubuntu 24.04 if you build on Ubuntu. From 25.10 on, its RISC-V glibc needs an RVA23 CPU, so a static binary built there fails on this board with `Illegal instruction`  
 - Linux with `/proc` filesystem  
 
 ---
